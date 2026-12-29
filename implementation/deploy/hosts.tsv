@@ -1,0 +1,7 @@
+# label	ssh_host	ssh_port	device (from edge-devices/hostnames.md, 2026-12-07 check)
+# asus-nuc14 is the local machine: run scripts/run_device.py directly, no SSH.
+raspberry-pi4b	10.0.13.177	22	Raspberry Pi 4 Model B Rev 1.5
+raspberry-pi3b	10.0.13.154	22	Raspberry Pi 3 Model B Plus Rev 1.3
+raspberry-pi5	10.0.13.174	22	Raspberry Pi 5 Model B Rev 1.1
+jetson-agx-orin	10.0.13.248	22	NVIDIA Jetson AGX Orin Developer Kit (CPU path only)
+droid-n97	10.0.13.105	22	Intel N97 mini PC (RAPL energy)

@@ -1,0 +1,42 @@
+{
+  "ref": {
+    "n_single": 500,
+    "latency_ms_median": 0.2325515,
+    "latency_ms_iqr": 0.03509125,
+    "batch_rows": 15060,
+    "batch_ms_per_row_median": 0.005202403985913769,
+    "energy_j_per_inference": null
+  },
+  "prune50": {
+    "n_single": 500,
+    "latency_ms_median": 0.233385,
+    "latency_ms_iqr": 0.02772125,
+    "batch_rows": 15060,
+    "batch_ms_per_row_median": 0.0042810954248154185,
+    "energy_j_per_inference": null
+  },
+  "prune80": {
+    "n_single": 500,
+    "latency_ms_median": 0.232265,
+    "latency_ms_iqr": 0.034622,
+    "batch_rows": 15060,
+    "batch_ms_per_row_median": 0.0054551215126868065,
+    "energy_j_per_inference": null
+  },
+  "int8": {
+    "n_single": 500,
+    "latency_ms_median": 0.3454155,
+    "latency_ms_iqr": 0.06562425,
+    "batch_rows": 15060,
+    "batch_ms_per_row_median": 0.008325188185408672,
+    "energy_j_per_inference": null
+  },
+  "prune80_int8": {
+    "n_single": 500,
+    "latency_ms_median": 0.3387755,
+    "latency_ms_iqr": 0.06886725,
+    "batch_rows": 15060,
+    "batch_ms_per_row_median": 0.007233976486669594,
+    "energy_j_per_inference": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ref": {
+    "bits": 32,
+    "sparsity_target": 0.0,
+    "nonzero_fraction": 0.9695,
+    "file_bytes": 20464,
+    "accuracy_select": 0.8555,
+    "accuracy_confirm": 0.8523
+  },
+  "prune50": {
+    "bits": 32,
+    "sparsity_target": 0.5,
+    "nonzero_fraction": 0.5,
+    "file_bytes": 12490,
+    "accuracy_select": 0.8533,
+    "accuracy_confirm": 0.8506
+  },
+  "prune80": {
+    "bits": 32,
+    "sparsity_target": 0.8,
+    "nonzero_fraction": 0.2,
+    "file_bytes": 6221,
+    "accuracy_select": 0.7905,
+    "accuracy_confirm": 0.79
+  },
+  "int8": {
+    "bits": 8,
+    "sparsity_target": 0.0,
+    "nonzero_fraction": 0.6279,
+    "file_bytes": 4894,
+    "accuracy_select": 0.8558,
+    "accuracy_confirm": 0.8519
+  },
+  "int4": {
+    "bits": 4,
+    "sparsity_target": 0.0,
+    "nonzero_fraction": 0.2066,
+    "file_bytes": 2666,
+    "accuracy_select": 0.8513,
+    "accuracy_confirm": 0.8448
+  },
+  "prune80_int8": {
+    "bits": 8,
+    "sparsity_target": 0.8,
+    "nonzero_fraction": 0.2,
+    "file_bytes": 3280,
+    "accuracy_select": 0.7905,
+    "accuracy_confirm": 0.791
+  }
+}

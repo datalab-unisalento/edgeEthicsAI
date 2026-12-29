@@ -1,0 +1,21 @@
+{
+  "ref": {
+    "float_max_abs_diff_vs_numpy": 4.5299530029296875e-06
+  },
+  "prune50": {
+    "float_max_abs_diff_vs_numpy": 4.947185516357422e-06
+  },
+  "prune80": {
+    "float_max_abs_diff_vs_numpy": 7.271766662597656e-06
+  },
+  "int8": {
+    "float_max_abs_diff_vs_numpy": 6.377696990966797e-06,
+    "int8_max_abs_diff_vs_float_ort": 0.7942566871643066,
+    "int8_pred_agreement_vs_float_ort": 0.9992727272727273
+  },
+  "prune80_int8": {
+    "float_max_abs_diff_vs_numpy": 1.7702579498291016e-05,
+    "int8_max_abs_diff_vs_float_ort": 0.5539059042930603,
+    "int8_pred_agreement_vs_float_ort": 0.9996363636363637
+  }
+}

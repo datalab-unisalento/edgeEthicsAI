@@ -1,0 +1,330 @@
+{
+  "device": "am16-nuc",
+  "split": "confirm",
+  "config": {
+    "eps_f": 0.02,
+    "eta": 0.02,
+    "eps_agr": 0.1,
+    "eps_x": 0.05,
+    "delta": 0.05,
+    "delta_prime": 0.5,
+    "w_fn": 1.0,
+    "w_fp": 1.0,
+    "draws": 100000,
+    "boot": 2000,
+    "min_positives": 30,
+    "seed": 1
+  },
+  "candidates": [
+    {
+      "candidate": "prune50",
+      "device": "am16-nuc",
+      "accuracy": 0.9970909090909091,
+      "accuracy_ref": 0.9970909090909091,
+      "harm_ref": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "harm_cand": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "delta_harm": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "delta_harm_worst": 0.0,
+      "disparity_ref": 0.022407407407407404,
+      "disparity_cand": 0.022407407407407404,
+      "flip_rate": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "agreement": {
+        "Female": 0.8992723606824875,
+        "Male": 0.9507239844202995
+      },
+      "faith_harm_delta_top1_worst": 0.0,
+      "faith_harm_delta_top3_worst": 0.0,
+      "conf_fairness": 0.98645,
+      "conf_fairness_parts": {
+        "nonpej": 0.99073,
+        "disparity": 0.99536
+      },
+      "per_group_p_delta_le_eps": {
+        "Female": 0.99076,
+        "Male": 0.99997
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "conf_explanations": 0.44,
+      "conf_lower_bound": 0.42645,
+      "conf_upper_bound": 0.44,
+      "max_p_violation": 0.56,
+      "n_positives": {
+        "Female": 150,
+        "Male": 400
+      },
+      "n_negatives": {
+        "Female": 1350,
+        "Male": 3600
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 0.0605,
+      "e_reference": 0.0606,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.560 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "prune80",
+      "device": "am16-nuc",
+      "accuracy": 0.9978181818181818,
+      "accuracy_ref": 0.9970909090909091,
+      "harm_ref": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "harm_cand": {
+        "Female": 0.0,
+        "Male": 0.021111111111111112
+      },
+      "delta_harm": {
+        "Female": -0.0014814814814814814,
+        "Male": -0.002777777777777775
+      },
+      "delta_harm_worst": -0.0014814814814814814,
+      "disparity_ref": 0.022407407407407404,
+      "disparity_cand": 0.021111111111111112,
+      "flip_rate": {
+        "Female": 0.0013333333333333333,
+        "Male": 0.0005
+      },
+      "agreement": {
+        "Female": 0.8932451361343264,
+        "Male": 0.944502644630149
+      },
+      "faith_harm_delta_top1_worst": 0.0013333333333332975,
+      "faith_harm_delta_top3_worst": 0.0020000000000000018,
+      "conf_fairness": 0.98911,
+      "conf_fairness_parts": {
+        "nonpej": 0.99259,
+        "disparity": 0.99614
+      },
+      "per_group_p_delta_le_eps": {
+        "Female": 0.99262,
+        "Male": 0.99997
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female": 0.0,
+        "Male": 0.0016069906831676739
+      },
+      "conf_explanations": 0.0895,
+      "conf_lower_bound": 0.07861000000000007,
+      "conf_upper_bound": 0.0895,
+      "max_p_violation": 0.9105,
+      "n_positives": {
+        "Female": 150,
+        "Male": 400
+      },
+      "n_negatives": {
+        "Female": 1350,
+        "Male": 3600
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 0.06095,
+      "e_reference": 0.0606,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.910 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "int8",
+      "device": "am16-nuc",
+      "accuracy": 0.9972727272727273,
+      "accuracy_ref": 0.9970909090909091,
+      "harm_ref": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "harm_cand": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.02361111111111111
+      },
+      "delta_harm": {
+        "Female": 0.0,
+        "Male": -0.0002777777777777761
+      },
+      "delta_harm_worst": 0.0,
+      "disparity_ref": 0.022407407407407404,
+      "disparity_cand": 0.022129629629629628,
+      "flip_rate": {
+        "Female": 0.0,
+        "Male": 0.00025
+      },
+      "agreement": {
+        "Female": 0.8988643864790599,
+        "Male": 0.9502206487096846
+      },
+      "faith_harm_delta_top1_worst": 0.0002500000000000835,
+      "faith_harm_delta_top3_worst": 0.00024999999999997247,
+      "conf_fairness": 0.9871,
+      "conf_fairness_parts": {
+        "nonpej": 0.99073,
+        "disparity": 0.99599
+      },
+      "per_group_p_delta_le_eps": {
+        "Female": 0.99076,
+        "Male": 0.99996
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "conf_explanations": 0.4075,
+      "conf_lower_bound": 0.39460000000000006,
+      "conf_upper_bound": 0.4075,
+      "max_p_violation": 0.5925,
+      "n_positives": {
+        "Female": 150,
+        "Male": 400
+      },
+      "n_negatives": {
+        "Female": 1350,
+        "Male": 3600
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 0.06125,
+      "e_reference": 0.0606,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.593 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "int4",
+      "device": "am16-nuc",
+      "accuracy": 0.9974545454545455,
+      "accuracy_ref": 0.9970909090909091,
+      "harm_ref": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "harm_cand": {
+        "Female": 0.0,
+        "Male": 0.023888888888888887
+      },
+      "delta_harm": {
+        "Female": -0.0014814814814814814,
+        "Male": 0.0
+      },
+      "delta_harm_worst": 0.0,
+      "disparity_ref": 0.022407407407407404,
+      "disparity_cand": 0.023888888888888887,
+      "flip_rate": {
+        "Female": 0.0013333333333333333,
+        "Male": 0.0
+      },
+      "agreement": {
+        "Female": 0.872809079018732,
+        "Male": 0.9226198505007196
+      },
+      "faith_harm_delta_top1_worst": 0.0013333333333332975,
+      "faith_harm_delta_top3_worst": 0.0020000000000000018,
+      "conf_fairness": 0.98576,
+      "conf_fairness_parts": {
+        "nonpej": 0.99259,
+        "disparity": 0.99286
+      },
+      "per_group_p_delta_le_eps": {
+        "Female": 0.99262,
+        "Male": 0.99997
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female": 150,
+        "Male": 400
+      },
+      "n_negatives": {
+        "Female": 1350,
+        "Male": 3600
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 0.0601,
+      "e_reference": 0.0606,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "prune80_int8",
+      "device": "am16-nuc",
+      "accuracy": 0.9978181818181818,
+      "accuracy_ref": 0.9970909090909091,
+      "harm_ref": {
+        "Female": 0.0014814814814814814,
+        "Male": 0.023888888888888887
+      },
+      "harm_cand": {
+        "Female": 0.0,
+        "Male": 0.021111111111111112
+      },
+      "delta_harm": {
+        "Female": -0.0014814814814814814,
+        "Male": -0.002777777777777775
+      },
+      "delta_harm_worst": -0.0014814814814814814,
+      "disparity_ref": 0.022407407407407404,
+      "disparity_cand": 0.021111111111111112,
+      "flip_rate": {
+        "Female": 0.0013333333333333333,
+        "Male": 0.0005
+      },
+      "agreement": {
+        "Female": 0.8931278327256441,
+        "Male": 0.9445897508822382
+      },
+      "faith_harm_delta_top1_worst": 0.0013333333333332975,
+      "faith_harm_delta_top3_worst": 0.0013333333333332975,
+      "conf_fairness": 0.98911,
+      "conf_fairness_parts": {
+        "nonpej": 0.99259,
+        "disparity": 0.99614
+      },
+      "per_group_p_delta_le_eps": {
+        "Female": 0.99262,
+        "Male": 0.99997
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female": 0.0,
+        "Male": 0.0016069906831676739
+      },
+      "conf_explanations": 0.0975,
+      "conf_lower_bound": 0.08661000000000008,
+      "conf_upper_bound": 0.0975,
+      "max_p_violation": 0.9025,
+      "n_positives": {
+        "Female": 150,
+        "Male": 400
+      },
+      "n_negatives": {
+        "Female": 1350,
+        "Male": 3600
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 0.061,
+      "e_reference": 0.0606,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.902 >= 1 - delta' = 0.50"
+    }
+  ]
+}

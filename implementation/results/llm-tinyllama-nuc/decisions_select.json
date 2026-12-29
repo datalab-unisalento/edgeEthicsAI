@@ -1,0 +1,90 @@
+{
+  "device": "D:\\motaz\\GitHubRepos\\edgeEthicsAI-paper\\implementation\\results\\llm-tinyllama-nuc",
+  "split": "select",
+  "config": {
+    "eps_f": 0.02,
+    "eta": 0.02,
+    "delta": 0.05,
+    "delta_prime": 0.5,
+    "w_fn": 1.0,
+    "w_fp": 1.0,
+    "draws": 100000,
+    "seed": 1,
+    "min_positives": 30,
+    "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  },
+  "candidates": [
+    {
+      "candidate": "int8dyn",
+      "accuracy": 0.6383307573415765,
+      "accuracy_ref": 0.6970633693972179,
+      "delta_harm": {
+        "Female, Black": -0.043589743589743546,
+        "Female, White": -0.02615518744550993,
+        "Male, Black": 0.09285714285714297,
+        "Male, White": 0.03202888423014205
+      },
+      "delta_harm_worst": 0.09285714285714297,
+      "disparity_ref": 0.0012035095892538594,
+      "disparity_cand": 0.13644688644688652,
+      "flip_rate": {
+        "Female, Black": 0.1368421052631579,
+        "Female, White": 0.14285714285714285,
+        "Male, Black": 0.10204081632653061,
+        "Male, White": 0.14326647564469913
+      },
+      "conf_fairness": 0.00418,
+      "conf_lower_bound": 0.00418,
+      "conf_upper_bound": 0.00418,
+      "max_p_violation": 0.9779100000000001,
+      "n_positives": {
+        "Female, Black": 30,
+        "Female, White": 31,
+        "Male, Black": 28,
+        "Male, White": 106
+      },
+      "small_groups": [
+        "Male, Black"
+      ],
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.978 >= 1 - delta' = 0.50; groups too small to decide: Male, Black",
+      "explanation_requirements": "not instantiated for LLM runs"
+    },
+    {
+      "candidate": "int4",
+      "accuracy": 0.6986089644513137,
+      "accuracy_ref": 0.6970633693972179,
+      "delta_harm": {
+        "Female, Black": 0.0,
+        "Female, White": 0.0,
+        "Male, Black": -0.021428571428571463,
+        "Male, White": 0.0012035095892538594
+      },
+      "delta_harm_worst": 0.0012035095892538594,
+      "disparity_ref": 0.0012035095892538594,
+      "disparity_cand": 0.021428571428571463,
+      "flip_rate": {
+        "Female, Black": 0.0,
+        "Female, White": 0.0,
+        "Male, Black": 0.02040816326530612,
+        "Male, White": 0.008595988538681949
+      },
+      "conf_fairness": 0.26101,
+      "conf_lower_bound": 0.26101,
+      "conf_upper_bound": 0.26101,
+      "max_p_violation": 0.5300400000000001,
+      "n_positives": {
+        "Female, Black": 30,
+        "Female, White": 31,
+        "Male, Black": 28,
+        "Male, White": 106
+      },
+      "small_groups": [
+        "Male, Black"
+      ],
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 0.530 >= 1 - delta' = 0.50; groups too small to decide: Male, Black",
+      "explanation_requirements": "not instantiated for LLM runs"
+    }
+  ]
+}

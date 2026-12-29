@@ -1,0 +1,14 @@
+{
+  "ref": {
+    "select_ms_per_row_mean": 65.0885,
+    "confirm_ms_per_row_mean": 125.0431
+  },
+  "int8dyn": {
+    "select_ms_per_row_mean": 65.2191,
+    "confirm_ms_per_row_mean": 43.3476
+  },
+  "int4": {
+    "select_ms_per_row_mean": 125.4847,
+    "confirm_ms_per_row_mean": 95.3748
+  }
+}

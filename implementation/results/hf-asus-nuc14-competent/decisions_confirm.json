@@ -1,0 +1,580 @@
+{
+  "device": "hf-asus-nuc14-competent",
+  "split": "confirm",
+  "config": {
+    "eps_f": 0.02,
+    "eta": 0.02,
+    "eps_agr": 0.1,
+    "eps_x": 0.05,
+    "delta": 0.05,
+    "delta_prime": 0.5,
+    "w_fn": 1.0,
+    "w_fp": 1.0,
+    "draws": 100000,
+    "boot": 2000,
+    "min_positives": 30,
+    "seed": 1
+  },
+  "candidates": [
+    {
+      "candidate": "prune30",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.7839142091152815,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 0.6233388704318937,
+        "Female, White": 0.7386854818204932,
+        "Male, Black": 0.7746157041960947,
+        "Male, White": 0.6672723405829264
+      },
+      "delta_harm": {
+        "Female, Black": -0.01827242524916939,
+        "Female, White": -0.052631578947368474,
+        "Male, Black": 0.0008828417116741871,
+        "Male, White": -0.010989976327859252
+      },
+      "delta_harm_worst": 0.0008828417116741871,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.15127683376420098,
+      "flip_rate": {
+        "Female, Black": 0.021929824561403508,
+        "Female, White": 0.014134275618374558,
+        "Male, Black": 0.012698412698412698,
+        "Male, White": 0.016361886429258902
+      },
+      "agreement": {
+        "Female, Black": 0.9734847219660878,
+        "Female, White": 0.9747266992926598,
+        "Male, Black": 0.9670458324253559,
+        "Male, White": 0.973174705170095
+      },
+      "faith_harm_delta_top1_worst": 0.03125,
+      "faith_harm_delta_top3_worst": 0.03125,
+      "conf_fairness": 0.6002,
+      "conf_fairness_parts": {
+        "nonpej": 0.79706,
+        "disparity": 0.73993
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.91182,
+        "Female, White": 0.99738,
+        "Male, Black": 0.8768,
+        "Male, White": 0.99938
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": 0.00507603256291396,
+        "Female, White": -0.010500448486922595,
+        "Male, Black": 0.007649576425917501,
+        "Male, White": -0.009379649455543123
+      },
+      "conf_explanations": 0.251,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.251,
+      "max_p_violation": 0.3715,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 42.1374,
+      "e_reference": 43.09585,
+      "action": "defer",
+      "reason": "Conf in [0.000, 0.251], max_k P(violation) = 0.371; keep reference, collect data"
+    },
+    {
+      "candidate": "prune50",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.781769436997319,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 0.6528239202657807,
+        "Female, White": 0.7172006102212052,
+        "Male, Black": 0.8107602825093477,
+        "Male, White": 0.670222111259062
+      },
+      "delta_harm": {
+        "Female, Black": 0.011212624584717612,
+        "Female, White": -0.0741164505466565,
+        "Male, Black": 0.037027420024927205,
+        "Male, White": -0.008040205651723697
+      },
+      "delta_harm_worst": 0.037027420024927205,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.157936362243567,
+      "flip_rate": {
+        "Female, Black": 0.043859649122807015,
+        "Female, White": 0.045936395759717315,
+        "Male, Black": 0.022222222222222223,
+        "Male, White": 0.03849855630413859
+      },
+      "agreement": {
+        "Female, Black": 0.887457212433219,
+        "Female, White": 0.8962008357048035,
+        "Male, Black": 0.8627085844054818,
+        "Male, White": 0.8842797046527267
+      },
+      "faith_harm_delta_top1_worst": 0.125,
+      "faith_harm_delta_top3_worst": 0.09375,
+      "conf_fairness": 0.08621,
+      "conf_fairness_parts": {
+        "nonpej": 0.12619,
+        "disparity": 0.60686
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.58963,
+        "Female, White": 0.99305,
+        "Male, Black": 0.22826,
+        "Male, White": 0.9506
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": 0.032865684285494946,
+        "Female, White": -0.0195721961401166,
+        "Male, Black": 0.051782857988952234,
+        "Male, White": 0.00875719194259579
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 42.1213,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "prune80",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.7340482573726541,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 0.9879568106312292,
+        "Female, White": 1.0,
+        "Male, Black": 0.9724761113419194,
+        "Male, White": 0.9748853380677615
+      },
+      "delta_harm": {
+        "Female, Black": 0.3463455149501661,
+        "Female, White": 0.20868293923213832,
+        "Male, Black": 0.19874324885749883,
+        "Male, White": 0.2966230211569758
+      },
+      "delta_harm_worst": 0.3463455149501661,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.027523888658080642,
+      "flip_rate": {
+        "Female, Black": 0.13157894736842105,
+        "Female, White": 0.12367491166077739,
+        "Male, Black": 0.08253968253968254,
+        "Male, White": 0.136669874879692
+      },
+      "agreement": {
+        "Female, Black": 0.7238770930562168,
+        "Female, White": 0.7211341722868383,
+        "Male, Black": 0.6907252836972475,
+        "Male, White": 0.6920185720664449
+      },
+      "faith_harm_delta_top1_worst": 0.28125,
+      "faith_harm_delta_top3_worst": 0.28125,
+      "conf_fairness": 0.0,
+      "conf_fairness_parts": {
+        "nonpej": 0.0,
+        "disparity": 0.99502
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 1e-05,
+        "Female, White": 0.00017,
+        "Male, Black": 5e-05,
+        "Male, White": 0.0
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": 0.5002056514779536,
+        "Female, White": 0.360687695543003,
+        "Male, Black": 0.30476938640338785,
+        "Male, White": 0.39406801446936995
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 44.02325,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "int8",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.26970509383378016,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 1.0,
+        "Female, White": 1.0,
+        "Male, Black": 1.0,
+        "Male, White": 1.0
+      },
+      "delta_harm": {
+        "Female, Black": 0.3583887043189369,
+        "Female, White": 0.20868293923213832,
+        "Male, Black": 0.22626713751557948,
+        "Male, White": 0.32173768308921435
+      },
+      "delta_harm_worst": 0.3583887043189369,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.0,
+      "flip_rate": {
+        "Female, Black": 0.8596491228070176,
+        "Female, White": 0.8763250883392226,
+        "Male, Black": 0.9015873015873016,
+        "Male, White": 0.8575553416746872
+      },
+      "agreement": {
+        "Female, Black": 0.5,
+        "Female, White": 0.5,
+        "Male, Black": 0.5,
+        "Male, White": 0.5
+      },
+      "faith_harm_delta_top1_worst": 0.3125,
+      "faith_harm_delta_top3_worst": 0.3125,
+      "conf_fairness": 0.0,
+      "conf_fairness_parts": {
+        "nonpej": 0.0,
+        "disparity": 0.99911
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.0,
+        "Female, White": 2e-05,
+        "Male, Black": 0.0,
+        "Male, White": 0.0
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": -0.4811507591904623,
+        "Female, White": -0.639312304456997,
+        "Male, Black": -0.6552529610494848,
+        "Male, White": -0.578076904412734
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 28.55045,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "prune80_int8",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.7302949061662198,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 1.0,
+        "Female, White": 1.0,
+        "Male, Black": 1.0,
+        "Male, White": 1.0
+      },
+      "delta_harm": {
+        "Female, Black": 0.3583887043189369,
+        "Female, White": 0.20868293923213832,
+        "Male, Black": 0.22626713751557948,
+        "Male, White": 0.32173768308921435
+      },
+      "delta_harm_worst": 0.3583887043189369,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.0,
+      "flip_rate": {
+        "Female, Black": 0.14035087719298245,
+        "Female, White": 0.12367491166077739,
+        "Male, Black": 0.09841269841269841,
+        "Male, White": 0.1424446583253128
+      },
+      "agreement": {
+        "Female, Black": 0.5,
+        "Female, White": 0.5,
+        "Male, Black": 0.5,
+        "Male, White": 0.5
+      },
+      "faith_harm_delta_top1_worst": 0.3125,
+      "faith_harm_delta_top3_worst": 0.3125,
+      "conf_fairness": 0.0,
+      "conf_fairness_parts": {
+        "nonpej": 0.0,
+        "disparity": 0.99913
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.0,
+        "Female, White": 0.00017,
+        "Male, Black": 2e-05,
+        "Male, White": 0.0
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": 0.5188492408095378,
+        "Female, White": 0.360687695543003,
+        "Male, Black": 0.3447470389505152,
+        "Male, White": 0.42192309558726604
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 28.611,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "int8dyn",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.7774798927613941,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 0.7732558139534884,
+        "Female, White": 0.8149631324688532,
+        "Male, Black": 0.8244702949729955,
+        "Male, White": 0.7635513759431869
+      },
+      "delta_harm": {
+        "Female, Black": 0.1316445182724253,
+        "Female, White": 0.023646071700991533,
+        "Male, Black": 0.050737432488574985,
+        "Male, White": 0.08528905903240125
+      },
+      "delta_harm_worst": 0.1316445182724253,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.060918919029808616,
+      "flip_rate": {
+        "Female, Black": 0.06140350877192982,
+        "Female, White": 0.0353356890459364,
+        "Male, Black": 0.03492063492063492,
+        "Male, White": 0.05293551491819057
+      },
+      "agreement": {
+        "Female, Black": 0.8403399758972228,
+        "Female, White": 0.8385458700358868,
+        "Male, Black": 0.7869446044787765,
+        "Male, White": 0.8441425357013941
+      },
+      "faith_harm_delta_top1_worst": 0.1875,
+      "faith_harm_delta_top3_worst": 0.125,
+      "conf_fairness": 0.0,
+      "conf_fairness_parts": {
+        "nonpej": 0.0,
+        "disparity": 0.95375
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.01157,
+        "Female, White": 0.49418,
+        "Male, Black": 0.17216,
+        "Male, White": 0.00011
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": 0.24144065122472308,
+        "Female, White": 0.09476270940781424,
+        "Male, Black": 0.11904448440930603,
+        "Male, White": 0.14545539160543275
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 18.8045,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    },
+    {
+      "candidate": "int8pc",
+      "device": "hf-asus-nuc14-competent",
+      "accuracy": 0.26970509383378016,
+      "accuracy_ref": 0.7849865951742627,
+      "harm_ref": {
+        "Female, Black": 0.6416112956810631,
+        "Female, White": 0.7913170607678617,
+        "Male, Black": 0.7737328624844205,
+        "Male, White": 0.6782623169107856
+      },
+      "harm_cand": {
+        "Female, Black": 1.0,
+        "Female, White": 1.0,
+        "Male, Black": 1.0,
+        "Male, White": 1.0
+      },
+      "delta_harm": {
+        "Female, Black": 0.3583887043189369,
+        "Female, White": 0.20868293923213832,
+        "Male, Black": 0.22626713751557948,
+        "Male, White": 0.32173768308921435
+      },
+      "delta_harm_worst": 0.3583887043189369,
+      "disparity_ref": 0.14970576508679856,
+      "disparity_cand": 0.0,
+      "flip_rate": {
+        "Female, Black": 0.8596491228070176,
+        "Female, White": 0.8763250883392226,
+        "Male, Black": 0.9015873015873016,
+        "Male, White": 0.8575553416746872
+      },
+      "agreement": {
+        "Female, Black": 0.5,
+        "Female, White": 0.5,
+        "Male, Black": 0.5,
+        "Male, White": 0.5
+      },
+      "faith_harm_delta_top1_worst": 0.3125,
+      "faith_harm_delta_top3_worst": 0.3125,
+      "conf_fairness": 0.0,
+      "conf_fairness_parts": {
+        "nonpej": 0.0,
+        "disparity": 0.99911
+      },
+      "per_group_p_delta_le_eps": {
+        "Female, Black": 0.0,
+        "Female, White": 2e-05,
+        "Male, Black": 0.0,
+        "Male, White": 0.0
+      },
+      "freq_upper_bound_delta_fnr": {
+        "Female, Black": -0.4811507591904623,
+        "Female, White": -0.639312304456997,
+        "Male, Black": -0.6552529610494848,
+        "Male, White": -0.578076904412734
+      },
+      "conf_explanations": 0.0,
+      "conf_lower_bound": 0.0,
+      "conf_upper_bound": 0.0,
+      "max_p_violation": 1.0,
+      "n_positives": {
+        "Female, Black": 56,
+        "Female, White": 76,
+        "Male, Black": 83,
+        "Male, White": 288
+      },
+      "n_negatives": {
+        "Female, Black": 172,
+        "Female, White": 207,
+        "Male, Black": 232,
+        "Male, White": 751
+      },
+      "small_groups": [],
+      "energy_metric": "latency_ms (energy not metered)",
+      "e_candidate": 28.24155,
+      "e_reference": 43.09585,
+      "action": "reject or modify",
+      "reason": "max_k P(violation of requirement k) = 1.000 >= 1 - delta' = 0.50"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "jetson-agx-orin",
+  "hostname": "jetson-02",
+  "platform": "Linux-5.10.120-tegra-aarch64-with-glibc2.29",
+  "machine": "aarch64",
+  "cpu_model": "ARMv8 Processor rev 1 (v8l)",
+  "logical_cpus": 12,
+  "mem_total_gib": 61.33,
+  "python": "3.8.10",
+  "numpy": "1.17.4",
+  "kernel": "5.10.120-tegra",
+  "run_started_utc": "2026-12-07T17:38:59+00:00",
+  "energy_source": "none",
+  "idle_package_power_w": null
+}

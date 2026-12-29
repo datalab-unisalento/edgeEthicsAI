@@ -1,0 +1,15 @@
+{
+  "label": "asus-nuc14",
+  "hostname": "msaad-NUC14RVS-B",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "machine": "x86_64",
+  "cpu_model": "Intel(R) Core(TM) Ultra 7 155H",
+  "logical_cpus": 22,
+  "mem_total_gib": 30.16,
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "kernel": "7.0.0-48-generic",
+  "run_started_utc": "2026-12-07T18:35:27+00:00",
+  "energy_source": "rapl-package",
+  "idle_package_power_w": 25.798308606123438
+}

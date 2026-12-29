@@ -1,0 +1,53 @@
+{
+  "label": "jetson-agx-orin",
+  "hostname": "jetson-02",
+  "platform": "Linux-5.10.120-tegra-aarch64-with-glibc2.29",
+  "machine": "aarch64",
+  "cpu_model": "ARMv8 Processor rev 1 (v8l)",
+  "logical_cpus": 12,
+  "mem_total_gib": 61.33,
+  "python": "3.8.10",
+  "numpy": "1.24.4",
+  "kernel": "5.10.120-tegra",
+  "runtime": "onnxruntime 1.16.3",
+  "task": "text-civilcomments",
+  "models": {
+    "ref": "ref.onnx",
+    "prune80": "prune80.onnx",
+    "int8": "ref_int8.onnx",
+    "prune80_int8": "prune80_int8.onnx",
+    "distilbert": "distilbert.onnx"
+  },
+  "manifest_source": {
+    "ref": "unitary/toxic-bert",
+    "prune80": "unitary/toxic-bert",
+    "int8": "unitary/toxic-bert",
+    "prune80_int8": "unitary/toxic-bert",
+    "distilbert": "agi-css/distilbert-base-uncased-finetuned-toxicity"
+  },
+  "head": {
+    "ref": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune80": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "int8": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune80_int8": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "distilbert": {
+      "type": "softmax",
+      "idx": 1
+    }
+  },
+  "explanations": "occlusion, subsample 32 rows per group, tau 0.05",
+  "run_started_utc": "2026-12-09T12:53:35+00:00",
+  "energy_source": "none"
+}

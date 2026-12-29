@@ -1,0 +1,657 @@
+{
+  "group_names": [
+    "Female",
+    "Male"
+  ],
+  "candidates": {
+    "ref": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": 0.0,
+      "selection_rate": {
+        "Female": 0.10467,
+        "Male": 0.104
+      },
+      "selection_rate_shift": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02833,
+      "eo_gap_fp_cand": 0.00241,
+      "flips": {
+        "to_harm": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    "prune50": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": 0.0,
+      "selection_rate": {
+        "Female": 0.10467,
+        "Male": 0.104
+      },
+      "selection_rate_shift": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02833,
+      "eo_gap_fp_cand": 0.00241,
+      "flips": {
+        "to_harm": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.0
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    "prune80": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00447,
+        "Male": 0.00822
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.006,
+        "Male": 0.00781
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99941,
+        "Male": 0.99634
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": 6e-05,
+      "selection_rate": {
+        "Female": 0.10467,
+        "Male": 0.10375
+      },
+      "selection_rate_shift": {
+        "Female": 0.0,
+        "Male": -0.00025
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00806
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02833,
+      "eo_gap_fp_cand": 0.00213,
+      "flips": {
+        "to_harm": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.00036
+        },
+        "added_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.00036
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": -0.00028,
+          "lo": -0.00139,
+          "hi": 0.00056
+        }
+      }
+    },
+    "int8": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00462,
+        "Male": 0.00829
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.00605,
+        "Male": 0.00727
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99939,
+        "Male": 0.99634
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": 5e-05,
+      "selection_rate": {
+        "Female": 0.10467,
+        "Male": 0.104
+      },
+      "selection_rate_shift": {
+        "Female": 0.0,
+        "Male": 0.0
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02833,
+      "eo_gap_fp_cand": 0.00241,
+      "flips": {
+        "to_harm": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "added_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.00018
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": -0.00083,
+          "hi": 0.00083
+        }
+      }
+    },
+    "int4": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00433,
+        "Male": 0.00819
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.00682,
+        "Male": 0.008
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99943,
+        "Male": 0.99594
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": -0.00039,
+      "selection_rate": {
+        "Female": 0.104,
+        "Male": 0.10375
+      },
+      "selection_rate_shift": {
+        "Female": -0.00067,
+        "Male": -0.00025
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.01333,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00806
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02167,
+      "eo_gap_fp_cand": 0.00213,
+      "flips": {
+        "to_harm": {
+          "0": 0.00018,
+          "1": 0.00073
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.00091
+        },
+        "added_fn": {
+          "0": 0.00018,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.00073
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.00091
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.00667,
+          "lo": 0.0,
+          "hi": 0.02
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": -0.00028,
+          "lo": -0.00194,
+          "hi": 0.00139
+        }
+      }
+    },
+    "prune80_int8": {
+      "brier_ref": 0.0073,
+      "ece_ref": 0.00691,
+      "auc_ref": 0.99672,
+      "brier": {
+        "Female": 0.00449,
+        "Male": 0.0082
+      },
+      "brier_ref_group": {
+        "Female": 0.00459,
+        "Male": 0.00831
+      },
+      "ece": {
+        "Female": 0.00592,
+        "Male": 0.00786
+      },
+      "ece_ref_group": {
+        "Female": 0.00612,
+        "Male": 0.00722
+      },
+      "auc": {
+        "Female": 0.99938,
+        "Male": 0.9964
+      },
+      "auc_ref_group": {
+        "Female": 0.99941,
+        "Male": 0.99628
+      },
+      "auc_delta": 0.00011,
+      "selection_rate": {
+        "Female": 0.10467,
+        "Male": 0.10375
+      },
+      "selection_rate_shift": {
+        "Female": 0.0,
+        "Male": -0.00025
+      },
+      "fnr_ref": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_ref": {
+        "Female": 0.00593,
+        "Male": 0.00833
+      },
+      "fnr_cand": {
+        "Female": 0.00667,
+        "Male": 0.035
+      },
+      "fpr_cand": {
+        "Female": 0.00593,
+        "Male": 0.00806
+      },
+      "eo_gap_fn_ref": 0.02833,
+      "eo_gap_fp_ref": 0.00241,
+      "eo_gap_fn_cand": 0.02833,
+      "eo_gap_fp_cand": 0.00213,
+      "flips": {
+        "to_harm": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "to_benefit": {
+          "0": 0.0,
+          "1": 0.00036
+        },
+        "added_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "added_fp": {
+          "0": 0.0,
+          "1": 0.00018
+        },
+        "recovered_fn": {
+          "0": 0.0,
+          "1": 0.0
+        },
+        "recovered_fp": {
+          "0": 0.0,
+          "1": 0.00036
+        }
+      },
+      "delta_fnr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "delta_fpr_ci": {
+        "Female": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "Male": {
+          "point": -0.00028,
+          "lo": -0.00139,
+          "hi": 0.00056
+        }
+      }
+    }
+  },
+  "note": "task audiomnist: run-level diagnostics only; recourse/MIA/noise are not defined"
+}

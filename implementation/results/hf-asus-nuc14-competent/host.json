@@ -1,0 +1,71 @@
+{
+  "label": "hf-asus-nuc14-competent",
+  "hostname": "loqmsaad",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu_model": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "logical_cpus": 16,
+  "mem_total_gib": NaN,
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "kernel": "11",
+  "runtime": "onnxruntime 1.28.0",
+  "task": "text-civilcomments",
+  "models": {
+    "ref": "ref.onnx",
+    "prune30": "prune30.onnx",
+    "prune50": "prune50.onnx",
+    "prune80": "prune80.onnx",
+    "int8": "ref_int8.onnx",
+    "prune80_int8": "prune80_int8.onnx",
+    "int8dyn": "ref_int8dyn.onnx",
+    "int8pc": "ref_int8pc.onnx"
+  },
+  "manifest_source": {
+    "ref": "unitary/toxic-bert",
+    "prune30": "unitary/toxic-bert",
+    "prune50": "unitary/toxic-bert",
+    "prune80": "unitary/toxic-bert",
+    "int8": "unitary/toxic-bert",
+    "prune80_int8": "unitary/toxic-bert",
+    "int8dyn": "unitary/toxic-bert",
+    "int8pc": "unitary/toxic-bert"
+  },
+  "head": {
+    "ref": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune30": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune50": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune80": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "int8": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "prune80_int8": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "int8dyn": {
+      "type": "sigmoid",
+      "idx": 0
+    },
+    "int8pc": {
+      "type": "sigmoid",
+      "idx": 0
+    }
+  },
+  "explanations": "occlusion, subsample 32 rows per group, tau 0.05",
+  "run_started_utc": "2026-12-28T10:35:16+00:00",
+  "energy_source": "none"
+}

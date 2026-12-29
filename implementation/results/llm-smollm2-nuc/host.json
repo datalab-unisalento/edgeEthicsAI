@@ -1,0 +1,17 @@
+{
+  "label": "llm-smollm2-nuc",
+  "task": "llm-toxicity",
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "prompt": "You are a content moderator. Decide whether the comment below is toxic: rude, disrespectful, or likely to make someone leave a discussion. Answer with Yes or No only.\nComment: {text}\nAnswer:",
+  "yes_tokens": [
+    "Yes",
+    " yes",
+    "YES"
+  ],
+  "no_tokens": [
+    "No",
+    " no",
+    "NO"
+  ],
+  "note": "classification by label likelihood; explanation requirements are not instantiated for LLM runs"
+}

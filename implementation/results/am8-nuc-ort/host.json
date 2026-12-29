@@ -1,0 +1,29 @@
+{
+  "label": "am8-nuc-ort",
+  "hostname": "loqmsaad",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "cpu_model": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "logical_cpus": 16,
+  "mem_total_gib": NaN,
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "runtime": "onnxruntime 1.28.0",
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "kernel": "11",
+  "models": {
+    "ref": "ref.onnx",
+    "prune50": "prune50.onnx",
+    "prune80": "prune80.onnx",
+    "int8": "int8_qdq.onnx",
+    "prune80_int8": "prune80_int8_qdq.onnx"
+  },
+  "int8_scheme": "QDQ: int8 weights (symmetric, per tensor), uint8 activations (asymmetric), calibrated on select split",
+  "explanations_from": "D:\\motaz\\GitHubRepos\\edgeEthicsAI-paper\\implementation\\results\\am8-nuc",
+  "run_started_utc": "2026-12-27T16:19:08+00:00",
+  "energy_source": "none",
+  "idle_package_power_w": null
+}

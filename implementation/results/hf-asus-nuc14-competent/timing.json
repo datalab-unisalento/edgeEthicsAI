@@ -1,0 +1,74 @@
+{
+  "ref": {
+    "n_single": 200,
+    "latency_ms_median": 43.09585,
+    "latency_ms_p95": 62.885029999999986,
+    "latency_ms_p99": 82.52437199999989,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 45.86409296871352,
+    "energy_j_per_inference": null
+  },
+  "prune30": {
+    "n_single": 200,
+    "latency_ms_median": 42.1374,
+    "latency_ms_p95": 47.57147,
+    "latency_ms_p99": 52.26089699999999,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 45.1173828124638,
+    "energy_j_per_inference": null
+  },
+  "prune50": {
+    "n_single": 200,
+    "latency_ms_median": 42.1213,
+    "latency_ms_p95": 47.636185,
+    "latency_ms_p99": 51.03705699999999,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 46.19700039063446,
+    "energy_j_per_inference": null
+  },
+  "prune80": {
+    "n_single": 200,
+    "latency_ms_median": 44.02325,
+    "latency_ms_p95": 66.06995999999994,
+    "latency_ms_p99": 99.04407799999998,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 62.418066015652585,
+    "energy_j_per_inference": null
+  },
+  "int8": {
+    "n_single": 200,
+    "latency_ms_median": 28.55045,
+    "latency_ms_p95": 33.08982499999999,
+    "latency_ms_p99": 34.82123899999999,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 40.08163632806827,
+    "energy_j_per_inference": null
+  },
+  "prune80_int8": {
+    "n_single": 200,
+    "latency_ms_median": 28.611,
+    "latency_ms_p95": 34.350404999999995,
+    "latency_ms_p99": 41.27112499999999,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 39.91526054687711,
+    "energy_j_per_inference": null
+  },
+  "int8dyn": {
+    "n_single": 200,
+    "latency_ms_median": 18.8045,
+    "latency_ms_p95": 23.85589,
+    "latency_ms_p99": 25.516307999999995,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 30.876923828145664,
+    "energy_j_per_inference": null
+  },
+  "int8pc": {
+    "n_single": 200,
+    "latency_ms_median": 28.24155,
+    "latency_ms_p95": 31.254604999999998,
+    "latency_ms_p99": 35.23770699999999,
+    "batch_rows": 256,
+    "batch_ms_per_row_median": 32.15770273436647,
+    "energy_j_per_inference": null
+  }
+}

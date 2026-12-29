@@ -1,0 +1,25 @@
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Derived data (regenerate with analysis/scripts/clean_corpus.py)
+data/processed/
+
+# Inbox for material received by mail; live copies are tracked in the repo
+# (the review notes moved to notes/, the coded workbook to analysis/coded/)
+attachments/
+
+# Build outputs
+dist/
+.DS_Store
+paper/figures/src/*.aux
+paper/figures/src/*.log
+__pycache__/
+*.pyc
